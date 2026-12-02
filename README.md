@@ -22,9 +22,9 @@ The platform aims to bridge the gap between academic learning and industry requi
 | Java | Backend programming |
 | Spring Boot | REST API development |
 | MySQL | Database |
-| Python | AI and analytics services (planned) |
-| FastAPI | Python backend services (planned) |
-| HTML, CSS, JavaScript | Frontend (planned) |
+| Python | AI and analytics services |
+| FastAPI | Python backend services |
+| HTML, CSS, JavaScript | Frontend |
 | Postman | API testing |
 | Git & GitHub | Version control |
 
